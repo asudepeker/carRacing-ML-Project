@@ -1,0 +1,3 @@
+numpy
+cma
+# environment: gymnasium[box2d]==1.2.2, pygame==2.6.1 (see environment.txt), Python 3.12
