@@ -1,0 +1,4 @@
+numpy
+torch==2.6.0
+# environment: gymnasium[box2d]==1.2.2, pygame==2.6.1 (see environment.txt), Python 3.12
+# training used the CUDA 12.4 build; inference runs on CPU

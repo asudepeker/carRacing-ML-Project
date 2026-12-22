@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 *.tmp
 train_stdout.log
+Algorithm_B_DAgger/data/
+Algorithm_B_DAgger/checkpoint.pt
+Algorithm_B_DAgger/current_weights.pt
