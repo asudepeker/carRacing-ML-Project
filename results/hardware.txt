@@ -1,0 +1,7 @@
+CPU: AMD Ryzen 5 7640HS w/ Radeon 760M Graphics (12 logical cores)
+OS: Windows-11-10.0.26300-SP0
+Python: 3.12.10
+gymnasium: 1.2.2
+numpy: 2.5.5
+torch: 2.6.0+cu124
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU (agents run inference on CPU)

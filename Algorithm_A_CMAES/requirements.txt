@@ -1,3 +1,9 @@
-numpy
-cma
-# environment: gymnasium[box2d]==1.2.2, pygame==2.6.1 (see environment.txt), Python 3.12
+# Python 3.12 (trained and tested with 3.12.10). No GPU needed.
+# If box2d-py fails to build (needs a C++ compiler):
+#   pip install swig setuptools wheel
+#   pip install box2d-py==2.3.5 --no-build-isolation
+swig
+gymnasium[box2d]==1.2.2
+pygame==2.6.1
+numpy>=1.26
+cma==4.6.0

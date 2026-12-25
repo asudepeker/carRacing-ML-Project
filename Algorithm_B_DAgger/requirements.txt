@@ -1,4 +1,11 @@
-numpy
+# Python 3.12 (trained and tested with 3.12.10). Inference runs on CPU.
+# Training used the CUDA build of PyTorch:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+# If box2d-py fails to build (needs a C++ compiler):
+#   pip install swig setuptools wheel
+#   pip install box2d-py==2.3.5 --no-build-isolation
+swig
+gymnasium[box2d]==1.2.2
+pygame==2.6.1
+numpy>=1.26
 torch==2.6.0
-# environment: gymnasium[box2d]==1.2.2, pygame==2.6.1 (see environment.txt), Python 3.12
-# training used the CUDA 12.4 build; inference runs on CPU
